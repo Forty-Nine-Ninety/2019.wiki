@@ -18,6 +18,8 @@ Add this to the build.gradle file:
 
 ## Commands that run other Commands
 
+Link to [`javadoc`](https://jitpack.io/com/github/chopshop-166/chopshoplib/2019.0.0-alpha6/javadoc/com/chopshop166/chopshoplib/commands/CommandUtils.html).
+
 | Command constructor | What does it do? |
 |--------------|-------------|
 | repeat(int numeberOfTimesToRun, Command commandToRepeat) | Repeats given command given times. |
