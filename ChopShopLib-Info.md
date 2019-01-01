@@ -5,6 +5,7 @@
 
 ## Adding ChopShopLib to the repo
 Add this to the build.gradle file:
+
     repositories {
         maven { url 'https://jitpack.io' }
     }
@@ -27,3 +28,14 @@ Add this to the build.gradle file:
 | Command constructor | What does it do? |
 |--------------|-------------|
 | waitUntil(BooleanSupplier condition) | This command waits until the given condition is true. Useful in command groups. |
+
+## What’s a BooleanConsumer?
+
+Example where robot drives until ultrasonic.getRangeInches() < 12:
+
+    //in Robot.java
+    Ultrasonic ultrasonic = new Ultrasonic();
+    BooleanConsumer inRange = () -> ultrasonic.getRangeInches() < 12;
+
+    public void AutonomusInit() {
+        Command autonomusCommand = new repeatWhile(inRange, new DriveStraight());
