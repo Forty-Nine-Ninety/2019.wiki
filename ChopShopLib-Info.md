@@ -31,6 +31,8 @@ Add this to the build.gradle file:
 
 ## What’s a BooleanConsumer?
 
+*See here for more info: https://www.oreilly.com/learning/java-8-functional-interfaces*
+
 Example where robot drives until ultrasonic.getRangeInches() < 12:
 
     //in Robot.java
