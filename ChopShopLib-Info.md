@@ -1,0 +1,23 @@
+# How to use ChopShopLib Commands 
+* See ChopShopLib’s [Github repo](https://github.com/chopshop-166/chopshoplib) and [javadoc](https://jitpack.io/com/github/chopshop-166/chopshoplib/2019.0.0-alpha6/javadoc/index.html) for more info.
+
+***
+
+## Adding ChopShopLib to the repo
+Add this to the build.gradle file:
+    repositories {
+        maven { url 'https://jitpack.io' }
+    }
+
+    dependencies {
+        compile group: 'com.chopshop166', name: 'chopshoplib', version: '2019.0.0-alpha6'
+    }
+
+***
+
+## Commands that run other Commands
+
+| Command constructor | What does it do? |
+|--------------|-------------|----------------|
+| repeat(int numeberOfTimesToRun, Command commandToRepeat) | Repeats given command given times. |
+|  |  |  |
