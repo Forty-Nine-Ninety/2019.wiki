@@ -18,6 +18,12 @@ Add this to the build.gradle file:
 ## Commands that run other Commands
 
 | Command constructor | What does it do? |
-|--------------|-------------|----------------|
+|--------------|-------------|
 | repeat(int numeberOfTimesToRun, Command commandToRepeat) | Repeats given command given times. |
-|  |  |  |
+| repeatWhile(BooleanSupplier condition, Command commandToRepeat) | Repeats given command while given Boolean condition is true. | 
+| timeoutCommand(double timeoutInSeconds, Command command) | Runs given command for given time, then cancels it. |
+
+## Other Commands
+| Command constructor | What does it do? |
+|--------------|-------------|
+| waitUntil(BooleanSupplier condition) | This command waits until the given condition is true. Useful in command groups. |
