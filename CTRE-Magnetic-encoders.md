@@ -1,0 +1,1 @@
+Details on absolute and relative modes: https://phoenix-documentation.readthedocs.io/en/latest/ch14_MCSensor.html#cross-the-road-electronics-magnetic-encoder-absolute-and-relative
